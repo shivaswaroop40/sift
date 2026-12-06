@@ -1,0 +1,113 @@
+{
+  "domain": "cybersecurity",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T13:55:39.995Z",
+  "dry_run": false,
+  "model": "claude-sonnet-5-5",
+  "candidates": 8,
+  "kept": 4,
+  "feeds": [
+    {
+      "name": "The Hacker News",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "name": "BleepingComputer",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "name": "Krebs on Security",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "name": "The Record",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "Dark Reading",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "SecurityWeek",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "name": "Help Net Security",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "name": "CISA Advisories",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "CISA News",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "SANS ISC",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "Schneier on Security",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "Project Zero",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "name": "Cisco Talos",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "name": "Unit 42",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "name": "Check Point Research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "name": "Securelist",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "name": "PortSwigger Research",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "name": "Wiz Blog",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "name": "arXiv cs.CR",
+      "ok": false,
+      "items": 0,
+      "error": "Status code 403"
+    }
+  ],
+  "triage_usage": {
+    "input": 1193,
+    "output": 692,
+    "cacheRead": 0,
+    "fallbacks": 0
+  }
+}
