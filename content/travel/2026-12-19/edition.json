@@ -1,0 +1,73 @@
+{
+  "domain": "travel",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:17:21.613Z",
+  "dry_run": false,
+  "model": "glm-5.3",
+  "candidates": 55,
+  "kept": 10,
+  "feeds": [
+    {
+      "name": "The Guardian Travel",
+      "ok": false,
+      "items": 0,
+      "error": "Status code 403"
+    },
+    {
+      "name": "New York Times Travel",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "name": "Condé Nast Traveler",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "name": "Skift",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "name": "Simple Flying",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "name": "Atlas Obscura",
+      "ok": true,
+      "items": 4
+    },
+    {
+      "name": "One Mile at a Time",
+      "ok": true,
+      "items": 14
+    },
+    {
+      "name": "View from the Wing",
+      "ok": true,
+      "items": 10
+    },
+    {
+      "name": "The Points Guy",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "name": "Nomadic Matt",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "name": "US State Dept Advisories",
+      "ok": true,
+      "items": 1
+    }
+  ],
+  "triage_usage": {
+    "input": 9373,
+    "output": 21407,
+    "cacheRead": 896,
+    "fallbacks": 0
+  }
+}
