@@ -1,0 +1,100 @@
+{
+  "domain": "chemical-engineering",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T11:48:33.808Z",
+  "dry_run": false,
+  "model": "glm-5.3",
+  "candidates": 130,
+  "kept": 12,
+  "feeds": [
+    {
+      "name": "The Chemical Engineer",
+      "ok": false,
+      "items": 0,
+      "error": "Status code 403"
+    },
+    {
+      "name": "Chemical Engineering Magazine",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "name": "ICIS",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "Process Worldwide",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "Chemical Industry Journal",
+      "ok": true,
+      "items": 2
+    },
+    {
+      "name": "AIChE",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "name": "ScienceDaily Chemistry",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "Phys.org Chemistry",
+      "ok": true,
+      "items": 16
+    },
+    {
+      "name": "Nature Chemical Engineering",
+      "ok": true,
+      "items": 8
+    },
+    {
+      "name": "AIChE Journal",
+      "ok": true,
+      "items": 74
+    },
+    {
+      "name": "Chemical Engineering Science",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "name": "Chemical Engineering Journal",
+      "ok": true,
+      "items": 100
+    },
+    {
+      "name": "Chem Eng Research and Design",
+      "ok": true,
+      "items": 57
+    },
+    {
+      "name": "I&EC Research",
+      "ok": false,
+      "items": 0,
+      "error": "Status code 403"
+    },
+    {
+      "name": "Reaction Chemistry & Engineering",
+      "ok": false,
+      "items": 0,
+      "error": "Status code 403"
+    },
+    {
+      "name": "arXiv physics.chem-ph",
+      "ok": true,
+      "items": 0
+    }
+  ],
+  "triage_usage": {
+    "input": 14255,
+    "output": 43127,
+    "cacheRead": 2258,
+    "fallbacks": 1
+  }
+}
