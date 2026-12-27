@@ -1,0 +1,112 @@
+{
+  "domain": "tech",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T11:25:52.580Z",
+  "dry_run": false,
+  "model": "glm-5.3",
+  "candidates": 37,
+  "kept": 9,
+  "feeds": [
+    {
+      "name": "Hacker News (100+ points)",
+      "ok": true,
+      "items": 14
+    },
+    {
+      "name": "Lobsters",
+      "ok": true,
+      "items": 19
+    },
+    {
+      "name": "LWN",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "The Register",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "name": "Ars Technica",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "InfoQ",
+      "ok": true,
+      "items": 7
+    },
+    {
+      "name": "TechCrunch",
+      "ok": true,
+      "items": 6
+    },
+    {
+      "name": "Simon Willison",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "name": "Martin Fowler",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "name": "The Pragmatic Engineer",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "Cloudflare Blog",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "Meta Engineering",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "name": "Netflix Tech Blog",
+      "ok": true,
+      "items": 1
+    },
+    {
+      "name": "GitHub Blog",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "AWS News",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "Kubernetes Blog",
+      "ok": true,
+      "items": 3
+    },
+    {
+      "name": "CNCF",
+      "ok": true,
+      "items": 9
+    },
+    {
+      "name": "arXiv cs.SE",
+      "ok": true,
+      "items": 0
+    },
+    {
+      "name": "arXiv cs.DC",
+      "ok": true,
+      "items": 0
+    }
+  ],
+  "triage_usage": {
+    "input": 4106,
+    "output": 16310,
+    "cacheRead": 524,
+    "fallbacks": 0
+  }
+}
